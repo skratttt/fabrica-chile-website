@@ -3,7 +3,7 @@ import original from './measurements.json';
 export type Measurement = [string, number | null, number | null, number | null];
 export type Survey = { id: string; name: string; data: Measurement[] };
 export const surveys: Survey[] = original as unknown as Survey[];
-export const MATRIX_DATE = '2026-11-16';
+export const MATRIX_DATE = '2026-11-23';
 export const FIRST_DATE = surveys.flatMap(s => s.data.map(p => p[0])).sort()[0];
 export const LAST_DATE = surveys.flatMap(s => s.data.map(p => p[0])).sort().at(-1)!;
 export const metrics = [

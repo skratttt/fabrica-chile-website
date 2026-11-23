@@ -1,5 +1,11 @@
 # Observatorio de Fábrica Chile
 
+## Actualización de datos del 23-11-2026
+
+La sección `/ecosistema` usa `MATRIZ_actualizada_23-11-2026.xlsx`, conservada también en `public/observatorio/`. Se agregaron las mediciones de Cadem (28 / 69 / 3 %) y Criteria (23 / 68 / 9 %) del 22-11-2026. Las 140 observaciones anteriores se cotejaron con las cinco hojas del Excel y se conservaron sin cambios. El total es de 142 mediciones: Cadem (68), Criteria (37), Pulso Ciudadano (13), Data Influye (8) y Panel Ciudadano (16).
+
+La última medición es del 22-11-2026. Las cinco fuentes siguen vigentes en la ventana de 30 días: aprobación 24,42 %, desaprobación 65,70 % y NS/NR 9,90 %. `workbook_averages.json` conserva los 110 promedios cacheados de la matriz como procedencia, sin alimentar los gráficos. Se actualizó `MATRIX_DATE`, compartida por el banner, las fuentes, los títulos, los metadatos y el CSV. Se conserva la matriz pública anterior para trazabilidad.
+
 ## Actualización de datos del 16-11-2026
 
 La sección `/ecosistema` usa `MATRIZ_actualizada_16-11-2026.xlsx`, conservada también en `public/observatorio/`. Se importaron las cinco hojas de encuestadoras a `measurements.json`: 140 mediciones, distribuidas en Cadem (67), Criteria (36), Pulso Ciudadano (13), Data Influye (8) y Panel Ciudadano (16). Se conservaron las 126 observaciones anteriores y se agregaron 14, incluidas diez de Panel Ciudadano desde junio. Las series se ordenan por fecha y los porcentajes se leen del Excel sin completar ni normalizar indicadores.
