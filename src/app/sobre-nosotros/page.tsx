@@ -142,6 +142,9 @@ export default function SobreNosotros() {
               <p className="text-[#424242]/70 text-lg leading-relaxed">
                 Analizamos problemas de alta complejidad buscando fortalecer la estabilidad democrática y la cohesión social, así como potenciar el desarrollo humano en un entorno justo y equitativo.
               </p>
+              <p className="mt-4 text-[#424242]/70 text-lg leading-relaxed">
+                Creemos que la generación de conocimiento y el desarrollo del país requieren tanto experiencia como nuevas perspectivas. Por eso, en Fabrica Chile apostamos por el encuentro entre generaciones, integrando talento joven y profesionales con trayectoria en un entorno de colaboración, aprendizaje y generación de ideas. Buscamos contribuir a la formación de una nueva masa crítica, transmitiendo experiencia y abriendo espacio a nuevas voces, miradas y liderazgos.
+              </p>
             </div>
           </FadeInScroll>
           <FadeInScroll direction="left" delay={0.2}>
