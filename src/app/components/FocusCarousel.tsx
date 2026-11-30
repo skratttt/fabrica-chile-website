@@ -30,7 +30,7 @@ const focusAreas: Person[] = [
         name: "Iván Morán",
         role: "Energía",
         image: "/assets/ivanmoran.jpeg",
-        objectPosition: "top",
+        objectPosition: "center 35%",
     },
     {
         id: 4,
