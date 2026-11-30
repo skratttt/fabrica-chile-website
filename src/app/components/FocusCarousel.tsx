@@ -26,6 +26,13 @@ const focusAreas: Person[] = [
         bio: "Abogado de la Universidad de Chile y máster en Derecho Constitucional de la PUCV. Subsecretario de Energía de Chile (2023-2026), expresidente del Partido Liberal (2016-2021) y excoordinador legislativo en el Congreso Nacional. Especialista en derecho administrativo económico, con experiencia en regulación energética y políticas de transición hacia energías renovables.",
     },
     {
+        id: 11,
+        name: "Iván Morán",
+        role: "Energía",
+        image: "/assets/ivanmoran.jpeg",
+        objectPosition: "top",
+    },
+    {
         id: 4,
         name: "Ernesto Muñoz",
         role: "Seguridad y justicia",
