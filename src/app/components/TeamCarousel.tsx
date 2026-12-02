@@ -25,6 +25,12 @@ const team: Person[] = [
     bio: "Estudiante de Periodismo de la Universidad Diego Portales con experiencia en gestión de prensa, comunicaciones e investigación periodística.",
   },
   {
+    id: 12,
+    name: "Francisca Araya",
+    role: "Investigadora",
+    image: "/assets/francisca araya.jpeg",
+  },
+  {
     id: 7,
     name: "Máximo Alonso",
     role: "Investigador",
