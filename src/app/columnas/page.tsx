@@ -4,6 +4,7 @@ import Footer from "@/app/components/Footer";
 import { AnimatedPageTitle, AnimatedWord } from "@/app/components/AnimatedTitle";
 import { getColumnas } from "@/lib/queries";
 import { FadeInScroll } from "@/app/components/FadeInScroll";
+import RefreshArchive from "./RefreshArchive";
 
 function formatDate(iso: string) {
     try {
@@ -22,6 +23,7 @@ export default async function ColumnasIndexPage() {
 
     return (
         <main className="min-h-screen bg-[#F5F5F5] pt-32 pb-24">
+            <RefreshArchive />
             <Navbar />
 
             <div className="max-w-7xl mx-auto px-6 py-12 lg:py-16">

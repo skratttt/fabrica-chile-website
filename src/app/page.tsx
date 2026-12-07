@@ -208,6 +208,7 @@ function ColumnsSection({ columnas }: { columnas: Columna[] }) {
           <FadeInScroll delay={0.2} direction="left">
             <Link
               href="/columnas"
+              prefetch={false}
               className="hidden md:block text-xs tracking-[0.2em] uppercase text-[#424242]/40 hover:text-[#D81B60] transition-colors"
             >
               Todas las opiniones →
