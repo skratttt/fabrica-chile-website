@@ -18,7 +18,7 @@ function formatDate(iso: string) {
 }
 
 export default async function ColumnasIndexPage() {
-    const columnas = await getColumnas();
+    const columnas = await getColumnas({ fresh: true });
 
     return (
         <main className="min-h-screen bg-[#F5F5F5] pt-32 pb-24">

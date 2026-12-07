@@ -33,14 +33,14 @@ export interface Estudio {
 
 // ── Queries ───────────────────────────────────────────────────────────────
 
-export async function getColumnas(): Promise<Columna[]> {
+export async function getColumnas({ fresh = false } = {}): Promise<Columna[]> {
   return sanityClient.fetch(
     `*[_type == "columna"] | order(publishedAt desc) {
       _id, title, slug, category, excerpt, author, publishedAt, readTime, featured,
       mainImage { asset->{ url } }
     }`,
     {},
-    { next: { revalidate: 60 } }
+    fresh ? { cache: "no-store" } : { next: { revalidate: 60 } }
   );
 }
 
