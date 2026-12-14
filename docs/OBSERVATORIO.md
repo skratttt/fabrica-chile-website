@@ -1,5 +1,9 @@
 # Observatorio de Fábrica Chile
 
+## Actualización de datos del 14-12-2026
+
+La matriz del 14 de diciembre agrega dos mediciones del 13 de diciembre, de Cadem (22 / 73 / 5 %) y Criteria (19 / 72 / 9 %), para un total de 150 mediciones. Al 13 de diciembre, las cuatro fuentes vigentes dentro de la ventana de 30 días promedian 20,60 % de aprobación, 70,38 % de desaprobación y 9,03 % de NS/NR. La última medición de Panel Ciudadano es del 10 de noviembre y queda fuera de esa ventana. La copia del Excel y sus 114 promedios históricos, incluido el del 13 de diciembre calculado con cinco fuentes, están en `public/observatorio/`.
+
 ## Actualización de datos del 07-12-2026
 
 La matriz del 7 de diciembre incorpora seis mediciones (dos de Cadem, dos de Criteria, una de Pulso Ciudadano y una de Data Influye) y conserva las 142 anteriores. Ecosistema muestra 148 mediciones. Al 6 de diciembre, las cinco fuentes están vigentes y promedian 23,28 % de aprobación, 68,10 % de desaprobación y 8,62 % de NS/NR. La copia del Excel y sus 113 promedios históricos están en `public/observatorio/`.
