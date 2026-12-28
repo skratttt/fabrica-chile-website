@@ -10,19 +10,19 @@ const mod = new Module(filename, module); mod.filename = filename; mod.paths = m
 const m = mod.exports;
 let checks = 0;
 function check(fn) { fn(); checks++; }
-check(() => assert.deepEqual(m.surveys.map(s => s.data.length), [72, 41, 14, 9, 16]));
-check(() => assert.equal(m.surveys.flatMap(s => s.data).length, 152));
-check(() => assert.equal(m.MATRIX_DATE, '2026-12-21'));
-check(() => assert.equal(m.LAST_DATE, '2026-12-20'));
+check(() => assert.deepEqual(m.surveys.map(s => s.data.length), [73, 42, 15, 10, 19]));
+check(() => assert.equal(m.surveys.flatMap(s => s.data).length, 159));
+check(() => assert.equal(m.MATRIX_DATE, '2026-12-28'));
+check(() => assert.equal(m.LAST_DATE, '2026-12-27'));
 check(() => assert.deepEqual(m.surveys.map(s => s.data.at(-1)), [
- ['2026-12-20',21,75,4], ['2026-12-20',19,72,9], ['2026-11-29',21.4,66.5,12.1],
- ['2026-11-25',20,70,10], ['2026-11-10',24,66,10],
+ ['2026-12-27',21,74,5], ['2026-12-24',15,75,10], ['2026-12-26',17.1,74.4,8.5],
+ ['2026-12-23',17,77,6], ['2026-12-21',19,71,10],
 ]));
-check(() => m.average(m.LAST_DATE).values.forEach((value, i) => assert(Math.abs(value - [20.35,70.875,8.775][i]) < 1e-10)));
-check(() => assert.deepEqual(m.average(m.LAST_DATE).counts, [4,4,4]));
-check(() => assert.equal(m.csv(m.surveys.map(s => s.id),m.LAST_DATE).split('\r\n').length,153));
-check(() => assert(m.csv(['cadem'],m.LAST_DATE).includes('Matriz 21-12-2026')));
-check(() => assert.deepEqual(fs.readFileSync('public/observatorio/MATRIZ_actualizada_21-12-2026.xlsx'),fs.readFileSync('MATRIZ_actualizada_21-12-2026.xlsx')));
+check(() => m.average(m.LAST_DATE).values.forEach((value, i) => assert(Math.abs(value - [17.82,74.28,7.9][i]) < 1e-10)));
+check(() => assert.deepEqual(m.average(m.LAST_DATE).counts, [5,5,5]));
+check(() => assert.equal(m.csv(m.surveys.map(s => s.id),m.LAST_DATE).split('\r\n').length,160));
+check(() => assert(m.csv(['cadem'],m.LAST_DATE).includes('Matriz 28-12-2026')));
+check(() => assert.deepEqual(fs.readFileSync('public/observatorio/MATRIZ_actualizada_28-12-2026.xlsx'),fs.readFileSync('MATRIZ_actualizada_28-12-2026.xlsx')));
 check(() => assert.deepEqual(m.interval('2026-11-01', '15'), {start:'2026-10-18',end:'2026-11-01'}));
 for (const period of ['15', '30', '90', 'all']) check(() => {
  const {start,end} = m.interval('2026-11-01', period);
@@ -75,6 +75,6 @@ const viewModule=new Module(viewFile,module);viewModule.filename=viewFile;viewMo
 viewModule.require=name=>name==='./Chart'?chartModule.exports:chartModule.require(name);
 viewModule._compile(ts.transpileModule(fs.readFileSync(viewFile,'utf8'),{compilerOptions:{module:ts.ModuleKind.CommonJS,target:ts.ScriptTarget.ES2022,jsx:ts.JsxEmit.ReactJSX,esModuleInterop:true}}).outputText,viewFile);
 check(()=>{const html=render(React.createElement(viewModule.exports.default));assert.equal((html.match(/<figure /g)||[]).length,1);assert(html.includes('Indicadores visibles'));assert(html.includes('Una mirada, todas las fuentes.'));assert(html.includes('stroke-dasharray="9 4"'));assert(html.includes('stroke-dasharray="2 5"'));assert(!html.includes('download='));assert(!html.includes('Diferencias con el demo'));assert(!html.includes('Método y fuentes'));assert(html.includes('Fuentes'));});
-check(()=>{const html=render(React.createElement(viewModule.exports.default));assert(html.includes('21-12-2026'));assert(html.includes('20-12-2026'));assert(html.includes('20,35'));assert(html.includes('70,88'));assert(html.includes('8,78'));assert(!html.includes('16-11-2026'));});
+check(()=>{const html=render(React.createElement(viewModule.exports.default));assert(html.includes('Matriz de origen: 28-12-2026'));assert(html.includes('27-12-2026'));assert(html.includes('17,82'));assert(html.includes('74,28'));assert(html.includes('7,9'));assert(!html.includes('Matriz de origen: 21-12-2026'));});
 check(()=>{const html=render(React.createElement(chartModule.exports.default,{...chartProps,series:chartProps.series.filter(s=>s.id==='cadem'),legendSeries:chartProps.series,selectedIds:['cadem'],onToggleSource:()=>{}}));for(const survey of m.surveys)assert(html.includes(survey.name));assert(html.includes('aria-label="Ocultar Cadem"'));assert(html.includes('aria-label="Mostrar Criteria"'));assert.equal((html.match(/obs-legend-toggle is-off/g)||[]).length,4);assert.equal((html.match(/obs-legend-toggle is-on/g)||[]).length,1);});
 console.log(`${checks} comprobaciones correctas: integridad, ventanas, historia sin futuro, faltantes, variaciones y CSV.`);
