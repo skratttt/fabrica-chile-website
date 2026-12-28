@@ -19,25 +19,11 @@ const focusAreas: Person[] = [
         bio: "Ingeniera comercial de la USACH y magíster en Gestión Estratégica de RR.HH. de la PUC. Fue Subsecretaria de Turismo de Chile (2023-2025), Senior Manager en Deloitte Chile liderando el área de Tourism, Hospitality & Leisure para América Latina, y directora asociada en The Canvas Group, donde participó en la estrategia de EcoCamp Patagonia. Con amplia trayectoria en gestión pública y consultoría estratégica en turismo.",
     },
     {
-        id: 3,
-        name: "Luis Felipe Ramos",
-        role: "Energía",
-        image: "/assets/luis felipe ramos.jpeg",
-        bio: "Abogado de la Universidad de Chile y máster en Derecho Constitucional de la PUCV. Subsecretario de Energía de Chile (2023-2026), expresidente del Partido Liberal (2016-2021) y excoordinador legislativo en el Congreso Nacional. Especialista en derecho administrativo económico, con experiencia en regulación energética y políticas de transición hacia energías renovables.",
-    },
-    {
         id: 11,
         name: "Iván Morán",
         role: "Energía",
         image: "/assets/ivanmoran.jpeg",
         objectPosition: "center 35%",
-    },
-    {
-        id: 4,
-        name: "Ernesto Muñoz",
-        role: "Seguridad y justicia",
-        image: "/assets/ernesto munoz.jpeg",
-        bio: "Abogado de la Universidad de Chile, MBA de la Universidad Alberto Hurtado y máster en Políticas Públicas y Ciencia Política de UC Berkeley. Fue Subsecretario de Justicia (2024-2026), director nacional del Sernac (2014-2018) y director en la Defensoría de la Niñez. Doctorando en Derecho, con trayectoria en protección al consumidor, derechos humanos y modernización de la justicia.",
     },
     {
         id: 5,
