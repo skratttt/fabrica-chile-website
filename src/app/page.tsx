@@ -136,7 +136,7 @@ function Hero() {
               Seguir en X
             </a>
             <a
-              href="https://www.youtube.com/channel/UCtzT5ASvbHBTJwLw8EpcRpA"
+              href="https://www.youtube.com/@FabricaChile_CL"
               target="_blank"
               rel="noopener noreferrer"
               className="pointer-events-auto border border-[#F5F5F5]/30 text-[#F5F5F5] px-8 py-4 text-xs tracking-[0.25em] uppercase font-semibold hover:border-[#F48FB1] hover:text-[#F48FB1] transition-all duration-300 whitespace-nowrap"

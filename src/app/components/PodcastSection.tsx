@@ -27,7 +27,7 @@ export default function PodcastSection() {
                     <FadeInScroll delay={0.4}>
                         <div className="flex flex-wrap gap-4">
                             <a
-                                href="https://www.youtube.com/channel/UCtzT5ASvbHBTJwLw8EpcRpA"
+                                href="https://www.youtube.com/@FabricaChile_CL"
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 className="bg-[#880E4F] text-[#FCE4EC] px-8 py-4 text-xs tracking-[0.25em] uppercase font-semibold hover:bg-[#D81B60] hover:text-white transition-all duration-300 flex items-center gap-3"
@@ -35,7 +35,7 @@ export default function PodcastSection() {
                                 <span>▶</span> Último Episodio
                             </a>
                             <a
-                                href="https://www.youtube.com/channel/UCtzT5ASvbHBTJwLw8EpcRpA"
+                                href="https://www.youtube.com/@FabricaChile_CL"
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 className="border border-[#880E4F]/20 text-[#880E4F] px-8 py-4 text-xs tracking-[0.25em] uppercase font-semibold hover:border-[#880E4F] hover:bg-[#880E4F]/5 transition-all duration-300"
