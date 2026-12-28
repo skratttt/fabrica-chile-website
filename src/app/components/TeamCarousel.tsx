@@ -44,12 +44,6 @@ const team: Person[] = [
     image: "/assets/magdalena-gajardo.jpg",
   },
   {
-    id: 10,
-    name: "Felipe Valenzuela",
-    role: "Investigador",
-    image: "/assets/felipe valenzuela.jpeg",
-  },
-  {
     id: 11,
     name: "Cristóbal Ramírez",
     role: "Investigador",
