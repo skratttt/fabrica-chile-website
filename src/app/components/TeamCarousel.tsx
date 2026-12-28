@@ -38,6 +38,12 @@ const team: Person[] = [
     bio: "Estudiante de Ciencia Política de la Universidad de Chile. Sus áreas de interés son las relaciones internacionales y el diseño de proyectos.",
   },
   {
+    id: 13,
+    name: "Magdalena Gajardo",
+    role: "Investigadora",
+    image: "/assets/magdalena-gajardo.jpg",
+  },
+  {
     id: 10,
     name: "Felipe Valenzuela",
     role: "Investigador",
